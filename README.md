@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Mascus Ad API](#mascus-ad-api) | `/v2/mascus/ad` | 1 | Get full details for a Mascus used equipment listing |
-| [Mascus Search API](#mascus-search-api) | `/v2/mascus/search` | 1 | Search used equipment listings on Mascus from a category URL, with pagination that keeps country and category filters. |
+| [Mascus Ad API](#mascus-ad-api) | `/v2/mascus/ad` | 100 | Get full details for a Mascus used equipment listing |
+| [Mascus Search API](#mascus-search-api) | `/v2/mascus/search` | 100 | Search used equipment listings on Mascus from a category URL, with pagination that keeps country and category filters. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Get full details for a Mascus used equipment listing: specs, price, seller and description.
 
-`GET | POST https://api.piloterr.com/v2/mascus/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mascus/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -186,7 +186,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search used equipment listings on Mascus from a category URL, with pagination that keeps country and category filters.
 
-`GET | POST https://api.piloterr.com/v2/mascus/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mascus/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -382,7 +382,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/mascus/ad` **1**, `/v2/mascus/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/mascus/ad` **100**, `/v2/mascus/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Mascus API return?
 
